@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "titulo": "Aprender json",
+        "completada": false
+    },
+    {
+        "id": 2,
+        "titulo": "Hacer ejercicio",
+        "completada": true
+    },
+    {
+        "id": 3,
+        "titulo": "Leer 30 minutos",
+        "completada": false
+    }
+]
